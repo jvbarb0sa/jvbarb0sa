@@ -5,7 +5,7 @@
   <p>
     <strong>Founder, FCS-STUDIO · Senior Product Designer · Frontend Builder</strong>
   </p>
- 
+
   <p>
     <sub>87+ projects · 8 sectors · 7 countries · shipping since 2019</sub>
   </p>
@@ -95,7 +95,7 @@
     <td width="33.3%" valign="top">
       <strong>03 · Verified Before Delivered</strong>
       <p>
-        AI executes, humans refine. No mega prompts, no unverified output, no production change without approval. Made by humans at FCS-STUDIO.
+        AI executes, humans refine. No mega prompts, no unverified output, no production change without approval. Built with AI. Refined and signed by humans at FCS-STUDIO.
       </p>
     </td>
   </tr>
@@ -178,7 +178,7 @@
 <p align="center">
   <strong>FCS-STUDIO &amp; Co.</strong><br />
   Brand engineering, product-grade interfaces &amp; operational software.<br />
-  <sub>Made by humans at FCS-STUDIO.</sub><br /><br />
+  <sub>Built with AI. Refined and signed by humans at FCS-STUDIO.</sub><br /><br />
   <a href="mailto:joao.fcsstudio@gmail.com">joao.fcsstudio@gmail.com</a> ·
   <a href="https://www.behance.net/fearcompany">Behance</a> ·
   <a href="https://www.instagram.com/eujoaovictorb">Instagram</a>
