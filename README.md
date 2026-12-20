@@ -5,9 +5,7 @@
   <p>
     <strong>Founder, FCS-STUDIO · Senior Product Designer · Frontend Builder</strong>
   </p>
-  <p>
-    Most people meet AI as a chatbot. I run a company with it.
-  </p>
+ 
   <p>
     <sub>87+ projects · 8 sectors · 7 countries · shipping since 2019</sub>
   </p>
