@@ -1,115 +1,118 @@
 <div align="center">
   <br />
-  <sub><code>FCS STUDIO · PRODUCT LAB</code></sub>
-  <h1>João Barbosa</h1>
+  <sub><code>FCS-STUDIO &amp; Co. · BRASÍLIA, BRAZIL</code></sub>
+  <h1>João Victor Barbosa</h1>
   <p>
-    <strong>Senior UI/UX Designer · Frontend Builder · Founder of FCS Studio</strong>
+    <strong>Founder, FCS-STUDIO · Senior Product Designer · Frontend Builder</strong>
   </p>
   <p>
-    Architecting product-grade SaaS interfaces, design systems, and operational software with precision.
+    Most people meet AI as a chatbot. I run a company with it.
+  </p>
+  <p>
+    <sub>87+ projects · 8 sectors · 7 countries · shipping since 2019</sub>
   </p>
   <br />
   <p>
     <a href="https://www.behance.net/fearcompany">
       <img src="https://img.shields.io/badge/Behance-Portfolio-09090B?style=flat-square&logo=behance&logoColor=FFFFFF&labelColor=18181B" alt="Behance" />
     </a>
+    <a href="https://www.instagram.com/eujoaovictorb">
+      <img src="https://img.shields.io/badge/Instagram-@eujoaovictorb-09090B?style=flat-square&logo=instagram&logoColor=FFFFFF&labelColor=18181B" alt="Instagram" />
+    </a>
     <a href="https://www.instagram.com/fcs_studio">
-      <img src="https://img.shields.io/badge/Instagram-FCS%20Studio-09090B?style=flat-square&logo=instagram&logoColor=FFFFFF&labelColor=18181B" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-FCS--STUDIO-09090B?style=flat-square&logo=instagram&logoColor=FFFFFF&labelColor=18181B" alt="Instagram FCS-STUDIO" />
     </a>
     <a href="mailto:joao.fcsstudio@gmail.com">
       <img src="https://img.shields.io/badge/Email-Direct%20Contact-09090B?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=18181B" alt="Email" />
-    </a>
-    <a href="https://github.com/jvbarb0sa">
-      <img src="https://img.shields.io/badge/GitHub-@jvbarb0sa-09090B?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=18181B" alt="GitHub" />
     </a>
   </p>
 </div>
 
 <br />
 
-> **Interfaces shouldn't be decorated. They should be engineered.**
-> At **FCS Studio**, every product is built as a cohesive system: sharp visual hierarchy, dense operational workflows, tokenized design logic, and production-grade frontend execution.
+> **If your company already delivers more than it looks like, the problem is not the product. It is perception.**
+> At **FCS-STUDIO** we rebuild how the market reads you: brand engineering, product-grade interfaces and operational software, designed as systems and shipped to production. Human refinement is the product. AI does the manual execution.
 
 ---
 
-### Selected Work
+### Shipping Now
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>KLIA HUB</strong><br />
-      <sub>Operational Workspace · Engineering Workflows</sub>
+      <strong>GLIA</strong><br />
+      <sub>Health SaaS · Type 1 Diabetes</sub>
       <p>
-        Centralized platform unifying projects, documents, approvals, communication, and decision visibility into a single low-friction workspace.
+        Glycemic control system replacing the paper log endocrinologists still ask for. Daily glucose, insulin, meals and clinical reports, with real account isolation, Google sign in and LGPD grade consent. Built for my partner. Becoming a system for patients, doctors and clinics.
       </p>
-      <code>Product Strategy</code> <code>UX Architecture</code> <code>UI System</code> <code>Frontend</code>
+      <code>Next.js</code> <code>TypeScript</code> <code>Turso</code> <code>Auth</code> <code>LGPD</code>
     </td>
     <td width="50%" valign="top">
-      <strong>Client Portal</strong><br />
-      <sub>External Workspace · Controlled Visibility</sub>
+      <strong>KLIA HUB</strong><br />
+      <sub>Operational Platform · Electrical Engineering</sub>
       <p>
-        Client-facing portal engineered for document access, structured communication, and frictionless status tracking with zero visual noise.
+        Production platform running a real engineering operation: supply sync, projects, clients, approvals and decision visibility in one low friction workspace.
       </p>
-      <code>Client UX</code> <code>Workflow Design</code> <code>Component Logic</code>
+      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>UX Architecture</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Business Dashboard</strong><br />
-      <sub>Decision Interface · Data Hierarchy</sub>
+      <strong>FCS-STUDIO &amp; Co.</strong><br />
+      <sub>Brand Engineering · Since 2019</sub>
       <p>
-        Executive and operational management layer focused on scannable metrics, process control, and high-density clarity.
+        Brand, sites and digital products for companies that outgrew how they look. Strategy, identity, Next.js sites and product design, 20 to 30 days from discovery to launch, with human approval on every high risk step.
       </p>
-      <code>Dashboard UI</code> <code>Data Visualization</code> <code>System Design</code>
+      <code>Brand Strategy</code> <code>Design Systems</code> <code>Motion</code> <code>WCAG 2.2</code>
     </td>
     <td width="50%" valign="top">
-      <strong>Web Experiences</strong><br />
-      <sub>Brand Positioning · Motion &amp; Conversion</sub>
+      <strong>Agent Orchestration</strong><br />
+      <sub>Open Patterns · Claude Code</sub>
       <p>
-        High-craft marketing websites and landing pages with editorial typography, disciplined motion (GSAP / Framer), and fast performance.
+        The workflow behind everything above, published openly: reusable skills, gated delivery from briefing to QA, guardrails and verification before anything ships. Built so small teams ship like senior teams, without AI slop.
       </p>
-      <code>Frontend Craft</code> <code>Motion Design</code> <code>Conversion UX</code>
+      <code>Claude Code</code> <code>Skills</code> <code>Guardrails</code> <code>QA Gates</code>
     </td>
   </tr>
 </table>
 
 ---
 
-### Core Capabilities
+### How I Work
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <strong>01 · Product &amp; UX Architecture</strong>
+      <strong>01 · Perception Is an Asset</strong>
       <p>
-        Information hierarchy, dense SaaS workflows, heuristic precision, and frictionless decision paths for complex business software.
+        A good brand is not a portfolio piece. It is trust capital that changes what the market believes, and what it pays.
       </p>
     </td>
     <td width="33.3%" valign="top">
-      <strong>02 · Design Systems</strong>
+      <strong>02 · Systems Over Screens</strong>
       <p>
-        Reusable component foundations, accessibility states, layout grids, and scalable visual rules built to survive product growth.
+        Every token, component and state is designed to scale across the product. Hierarchy first, useful density, zero decoding required.
       </p>
     </td>
     <td width="33.3%" valign="top">
-      <strong>03 · Frontend Execution</strong>
+      <strong>03 · Verified Before Delivered</strong>
       <p>
-        Production-ready React, Next.js, and TypeScript interfaces with responsive discipline, intentional motion, and sub-second polish.
+        AI executes, humans refine. No mega prompts, no unverified output, no production change without approval. Made by humans at FCS-STUDIO.
       </p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>Design Principles &amp; Operating Standard</strong> <sub>(click to expand)</sub></summary>
+<summary><strong>Operating Standard</strong> <sub>(click to expand)</sub></summary>
 <br />
 
 | Principle | Execution Standard |
 | :--- | :--- |
-| **Hierarchy First** | Users must immediately see what matters, what changed, and what to do next, with zero decoding required. |
-| **Systems Over Screens** | Every token, component, and state decision is designed to scale across the entire product, never for one isolated page. |
-| **Useful Density** | High-craft software is not empty. It is structured, scannable, and dense exactly where operational workflows demand it. |
-| **Production Polish** | Design only becomes real in the browser: micro-interactions, responsive edge cases, accessibility, and speed are non-negotiable. |
+| **Hierarchy First** | Users see what matters, what changed and what to do next, immediately. |
+| **Useful Density** | High craft software is not empty. It is structured and dense exactly where the work demands it. |
+| **Production Polish** | Design becomes real in the browser: micro interactions, responsive edge cases, accessibility and speed are non negotiable. |
+| **Zero AI Slop** | Generic gradients, empty adjectives and unverified claims get cut. If it could belong to any studio, it does not ship. |
 
 </details>
 
@@ -119,10 +122,12 @@
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Core Frontend** | `TypeScript` · `React` · `Next.js` · `Vite` · `JavaScript` · `HTML5` · `CSS3` |
+| **Core Frontend** | `TypeScript` · `React` · `Next.js` · `Vite` · `HTML5` · `CSS3` |
 | **UI & Motion** | `Tailwind CSS` · `shadcn/ui` · `Radix UI` · `GSAP` · `Framer Motion` · `Lenis` |
-| **Data & Backend** | `Supabase` · `PostgreSQL` · `MySQL` · `PHP` · `WordPress` · `Elementor` |
-| **Design & Ops** | `Figma` · `Design Systems` · `Git` · `GitHub` |
+| **Data & Backend** | `Supabase` · `PostgreSQL` · `Turso` · `MySQL` · `WordPress` |
+| **Design & Agents** | `Figma` · `Design Systems` · `Claude Code` · `Agent Skills` · `GitHub` |
+
+<sub>16 Claude Academy courses completed, 12 badges. I study the tool I bet the company on.</sub>
 
 ---
 
@@ -173,9 +178,10 @@
 ---
 
 <p align="center">
-  <strong>FCS Studio</strong><br />
-  Product-grade interfaces, sharp UX systems &amp; operational software.<br /><br />
+  <strong>FCS-STUDIO &amp; Co.</strong><br />
+  Brand engineering, product-grade interfaces &amp; operational software.<br />
+  <sub>Made by humans at FCS-STUDIO.</sub><br /><br />
   <a href="mailto:joao.fcsstudio@gmail.com">joao.fcsstudio@gmail.com</a> ·
   <a href="https://www.behance.net/fearcompany">Behance</a> ·
-  <a href="https://www.instagram.com/fcs_studio">Instagram</a>
+  <a href="https://www.instagram.com/eujoaovictorb">Instagram</a>
 </p>
