@@ -41,7 +41,7 @@
       <strong>GLIA</strong><br />
       <sub>Health SaaS · Type 1 Diabetes</sub>
       <p>
-        Glycemic control system replacing the paper log endocrinologists still ask for. Daily glucose, insulin, meals and clinical reports, with real account isolation, Google sign in and LGPD grade consent. Built for my partner. Becoming a system for patients, doctors and clinics.
+        Glycemic control system replacing the paper log endocrinologists still ask for. Daily glucose, insulin, meals and clinical reports, with real account isolation, Google sign in and LGPD grade consent. Becoming a system for patients, doctors and clinics.
       </p>
       <code>Next.js</code> <code>TypeScript</code> <code>Turso</code> <code>Auth</code> <code>LGPD</code>
     </td>
