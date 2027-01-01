@@ -1,22 +1,22 @@
 {
   "username": "jvbarb0sa",
-  "generated_at": "2026-12-31T14:39:51Z",
+  "generated_at": "2027-01-01T15:03:52Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2027-01-01"
+  },
+  "total_contributions": 10858,
+  "active_days": 266,
+  "avg_per_active_day": 40.8,
+  "current_streak": {
+    "length": 188,
+    "start": "2026-06-27",
     "end": "2026-12-31"
   },
-  "total_contributions": 10857,
-  "active_days": 265,
-  "avg_per_active_day": 41.0,
-  "current_streak": {
-    "length": 187,
-    "start": "2026-06-27",
-    "end": "2026-12-30"
-  },
   "longest_streak": {
-    "length": 187,
+    "length": 188,
     "start": "2026-06-27",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "best_day": {
     "date": "2026-03-19",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-12",
-      "total": 331
+      "total": 332
+    },
+    {
+      "month": "2027-01",
+      "total": 0
     }
   ],
   "days": [
@@ -1551,6 +1555,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ]
